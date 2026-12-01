@@ -1,0 +1,21 @@
+{
+  "allFiles": [
+    {
+      "file": "/storage/emulated/0/CodeOnTheGoProjects/DANZYX VIRTUAL NUMBER/app/src/main/java/com/danzyx/virtualnumber/MainActivity.java",
+      "selection": {
+        "end": {
+          "column": 0,
+          "index": 0,
+          "line": 0
+        },
+        "start": {
+          "column": 0,
+          "index": 0,
+          "line": 0
+        }
+      }
+    }
+  ],
+  "projectPath": "/storage/emulated/0/CodeOnTheGoProjects/DANZYX VIRTUAL NUMBER",
+  "selectedFile": "/storage/emulated/0/CodeOnTheGoProjects/DANZYX VIRTUAL NUMBER/app/src/main/java/com/danzyx/virtualnumber/MainActivity.java"
+}
