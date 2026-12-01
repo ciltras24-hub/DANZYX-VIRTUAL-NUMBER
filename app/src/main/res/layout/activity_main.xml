@@ -3,125 +3,193 @@
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="#080E1A"
-    android:fillViewport="true">
+    android:fillViewport="true"
+    android:overScrollMode="never">
 
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
         android:orientation="vertical"
-        android:padding="20dp">
+        android:padding="22dp">
 
-        <TextView
-            android:layout_width="wrap_content"
+        <!-- HEADER -->
+        <LinearLayout
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="DANZYX"
-            android:textColor="#FFFFFF"
-            android:textSize="28sp"
-            android:textStyle="bold"/>
+            android:gravity="center_vertical"
+            android:orientation="horizontal">
 
-        <TextView
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="VIRTUAL NUMBER"
-            android:textColor="#00D5FF"
-            android:textSize="13sp"
-            android:textStyle="bold"/>
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:orientation="vertical">
 
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="DANZYX"
+                    android:textColor="#FFFFFF"
+                    android:textSize="29sp"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.06"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="VIRTUAL NUMBER"
+                    android:textColor="#00D5FF"
+                    android:textSize="12sp"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.15"/>
+            </LinearLayout>
+
+            <TextView
+                android:layout_width="42dp"
+                android:layout_height="42dp"
+                android:background="#142F4D"
+                android:gravity="center"
+                android:text="D"
+                android:textColor="#00D5FF"
+                android:textSize="22sp"
+                android:textStyle="bold"/>
+        </LinearLayout>
+
+        <!-- WELCOME -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="30dp"
+            android:layout_marginTop="35dp"
             android:text="Selamat Datang!"
             android:textColor="#FFFFFF"
-            android:textSize="25sp"
+            android:textSize="26sp"
             android:textStyle="bold"/>
 
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
+            android:layout_marginTop="6dp"
             android:text="Kelola nomor virtual Anda dengan mudah."
             android:textColor="#AAB4C5"
             android:textSize="14sp"/>
 
+        <!-- SALDO CARD -->
         <LinearLayout
             android:layout_width="match_parent"
-            android:layout_height="130dp"
+            android:layout_height="155dp"
             android:layout_marginTop="25dp"
             android:background="#14243A"
             android:gravity="center_vertical"
             android:orientation="vertical"
-            android:padding="20dp">
+            android:padding="22dp">
 
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="SALDO ANDA"
+                android:text="WALLET BALANCE"
                 android:textColor="#AAB4C5"
-                android:textSize="13sp"/>
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.12"/>
 
             <TextView
                 android:id="@+id/txtSaldo"
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:layout_marginTop="10dp"
+                android:layout_marginTop="12dp"
                 android:text="Rp 0"
                 android:textColor="#00D5FF"
-                android:textSize="30sp"
+                android:textSize="34sp"
                 android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="7dp"
+                android:text="Saldo akun DANZYX Anda"
+                android:textColor="#8293A9"
+                android:textSize="12sp"/>
         </LinearLayout>
 
+        <!-- MENU TITLE -->
         <TextView
-            android:layout_width="wrap_content"
+            android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="28dp"
+            android:layout_marginTop="32dp"
             android:text="MENU UTAMA"
             android:textColor="#FFFFFF"
-            android:textSize="17sp"
-            android:textStyle="bold"/>
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.08"/>
 
+        <!-- DEPOSIT -->
         <Button
             android:id="@+id/btnDeposit"
             android:layout_width="match_parent"
-            android:layout_height="55dp"
-            android:layout_marginTop="15dp"
-            android:text="DEPOSIT SALDO"
+            android:layout_height="62dp"
+            android:layout_marginTop="17dp"
+            android:backgroundTint="#087CF0"
+            android:stateListAnimator="@null"
+            android:text="＋  DEPOSIT SALDO"
+            android:textAllCaps="false"
             android:textColor="#FFFFFF"
-            android:backgroundTint="#087CF0"/>
+            android:textSize="16sp"
+            android:textStyle="bold"
+            android:letterSpacing="0.02"/>
 
+        <!-- BUY NUMBER -->
         <Button
             android:id="@+id/btnNomor"
             android:layout_width="match_parent"
-            android:layout_height="55dp"
-            android:layout_marginTop="12dp"
-            android:text="BELI NOMOR VIRTUAL"
+            android:layout_height="62dp"
+            android:layout_marginTop="13dp"
+            android:backgroundTint="#142F4D"
+            android:stateListAnimator="@null"
+            android:text="▣  BELI NOMOR VIRTUAL"
+            android:textAllCaps="false"
             android:textColor="#FFFFFF"
-            android:backgroundTint="#142F4D"/>
+            android:textSize="15sp"
+            android:textStyle="bold"/>
 
+        <!-- HISTORY -->
         <Button
             android:id="@+id/btnRiwayat"
             android:layout_width="match_parent"
-            android:layout_height="55dp"
-            android:layout_marginTop="12dp"
-            android:text="RIWAYAT TRANSAKSI"
+            android:layout_height="62dp"
+            android:layout_marginTop="13dp"
+            android:backgroundTint="#142F4D"
+            android:stateListAnimator="@null"
+            android:text="◷  RIWAYAT TRANSAKSI"
+            android:textAllCaps="false"
             android:textColor="#FFFFFF"
-            android:backgroundTint="#142F4D"/>
+            android:textSize="15sp"
+            android:textStyle="bold"/>
 
+        <!-- REFUND -->
         <Button
             android:id="@+id/btnRefund"
             android:layout_width="match_parent"
-            android:layout_height="55dp"
-            android:layout_marginTop="12dp"
-            android:text="PENGAJUAN REFUND"
+            android:layout_height="62dp"
+            android:layout_marginTop="13dp"
+            android:backgroundTint="#142F4D"
+            android:stateListAnimator="@null"
+            android:text="↩  PENGAJUAN REFUND"
+            android:textAllCaps="false"
             android:textColor="#FFFFFF"
-            android:backgroundTint="#142F4D"/>
+            android:textSize="15sp"
+            android:textStyle="bold"/>
 
+        <!-- FOOTER -->
         <TextView
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="35dp"
+            android:layout_marginTop="38dp"
+            android:layout_marginBottom="15dp"
             android:gravity="center"
             android:text="DANZYX VIRTUAL NUMBER © 2026"
             android:textColor="#718096"
-            android:textSize="11sp"/>
+            android:textSize="11sp"
+            android:letterSpacing="0.08"/>
+
     </LinearLayout>
 </ScrollView>
